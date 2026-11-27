@@ -1,0 +1,66 @@
+{
+  "asof": "2026-11-27",
+  "existing": 481,
+  "added": 4,
+  "removed": 0,
+  "final": 485,
+  "additions": [
+    {
+      "code": "600839.SH",
+      "name": "四川长虹",
+      "market_cap_yi": 306.1,
+      "sw_l1": "家用电器",
+      "sw_l2": "黑色家电",
+      "l2_rank": 2,
+      "reason": "申万二级市值前二"
+    },
+    {
+      "code": "300247.SZ",
+      "name": "融捷健康",
+      "market_cap_yi": 25.5,
+      "sw_l1": "家用电器",
+      "sw_l2": "其他家电Ⅱ",
+      "l2_rank": 2,
+      "reason": "申万二级市值前二"
+    },
+    {
+      "code": "000629.SZ",
+      "name": "钒钛股份",
+      "market_cap_yi": 234.1,
+      "sw_l1": "钢铁",
+      "sw_l2": "冶钢原料",
+      "l2_rank": 2,
+      "reason": "申万二级市值前二"
+    },
+    {
+      "code": "603983.SH",
+      "name": "丸美生物",
+      "market_cap_yi": 119.1,
+      "sw_l1": "美容护理",
+      "sw_l2": "化妆品",
+      "l2_rank": 2,
+      "reason": "申万二级市值前二"
+    }
+  ],
+  "forecast_changes": 1045,
+  "q3_actual_count": 485,
+  "q3_actual_complete": true,
+  "q4_actual_count": 0,
+  "q4_lock_column_inserted": false,
+  "status": "completed",
+  "online_written": true,
+  "source_sheet": "Ttv1Y7",
+  "source_rule_count": 17,
+  "annual_changes": 292,
+  "annual_changed_companies": 112,
+  "annual_quarter_reconciliations": 1455,
+  "personal_notes_preserved": 3,
+  "q4_lock_prepared": true,
+  "q4_lock_written": true,
+  "sheet_id": "WVCcnu",
+  "url": "https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=WVCcnu",
+  "existing_q4_locks_preserved": true,
+  "conditional_format_rules": 17,
+  "row_height_px": 29,
+  "industry_order": "sw_daily official L1/L2 caps, same as project 2.2"
+}
