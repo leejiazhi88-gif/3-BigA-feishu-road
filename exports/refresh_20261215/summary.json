@@ -1,0 +1,58 @@
+{
+  "asof": "2026-12-15",
+  "existing": 491,
+  "added": 3,
+  "removed": 0,
+  "final": 494,
+  "additions": [
+    {
+      "code": "002304.SZ",
+      "name": "洋河股份",
+      "market_cap_yi": 601.8,
+      "sw_l1": "食品饮料",
+      "sw_l2": "白酒Ⅱ",
+      "l2_rank": 5,
+      "reason": "市值超过600亿元"
+    },
+    {
+      "code": "601139.SH",
+      "name": "深圳燃气",
+      "market_cap_yi": 190.2,
+      "sw_l1": "公用事业",
+      "sw_l2": "燃气Ⅱ",
+      "l2_rank": 2,
+      "reason": "申万二级市值前二"
+    },
+    {
+      "code": "605183.SH",
+      "name": "确成股份",
+      "market_cap_yi": 59.6,
+      "sw_l1": "基础化工",
+      "sw_l2": "橡胶",
+      "l2_rank": 2,
+      "reason": "申万二级市值前二"
+    }
+  ],
+  "forecast_changes": 418,
+  "q3_actual_count": 494,
+  "q3_actual_complete": true,
+  "q4_actual_count": 0,
+  "q4_lock_column_inserted": false,
+  "status": "completed",
+  "online_written": true,
+  "source_sheet": "WOAj2J",
+  "source_rule_count": 18,
+  "annual_changes": 114,
+  "annual_changed_companies": 46,
+  "annual_quarter_reconciliations": 1482,
+  "personal_notes_preserved": 3,
+  "q4_lock_prepared": true,
+  "q4_lock_written": true,
+  "sheet_id": "beOOmf",
+  "url": "https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=beOOmf",
+  "existing_q4_locks_preserved": true,
+  "conditional_format_rules": 18,
+  "row_height_px": 29,
+  "profit_forecast_archive_preserved": true,
+  "industry_order": "sw_daily official L1/L2 caps, same as project 2.2"
+}
