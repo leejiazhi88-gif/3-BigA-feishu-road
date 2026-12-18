@@ -293,3 +293,13 @@ confirmation is needed for the already-authorized sheet copy.
 46家公司有114项年度预测变化。年度利润与四个季度之和共核对1482组。旧值、新值及变动比例见 annual_changes.csv。
 
 行业按当日申万公布市值排序，新增公司已补充主营构成。三列笔记、11月27日预测存档、Q4锁定值、18条条件格式和29px行高均已核验。新增公司的历史预测存档留空。
+
+## 2026-12-18 refresh
+
+从12月11日表复制出新表并刷新至12月15日收盘。[飞书新表](https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=xx4bCA)
+
+共494家公司。新增，保留原有494家公司。新增范围及入选原因见 additions.json。
+
+32家公司有79项年度预测变化。年度利润与四个季度之和共核对1482组。旧值、新值及变动比例见 annual_changes.csv。
+
+行业按当日申万公布市值排序，新增公司已补充主营构成。三列笔记、11月27日预测存档、Q4锁定值、18条条件格式和29px行高均已核验。新增公司的历史预测存档留空。
