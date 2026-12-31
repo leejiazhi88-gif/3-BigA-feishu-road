@@ -1,6 +1,6 @@
 # 2026-12-30全部表刷新
 
-从12月11日表复制出新表并刷新至12月15日收盘。[飞书新表](https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=SIsO4b)
+从12月18日表复制出新表并刷新至12月30日收盘。[飞书新表](https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=SIsO4b)
 
 共499家公司。新增亿联网络、华翔股份、峨眉山Ａ、行动教育、国脉科技，保留原有494家公司。新增范围及入选原因见 additions.json。
 
