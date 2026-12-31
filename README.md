@@ -288,18 +288,28 @@ confirmation is needed for the already-authorized sheet copy.
 
 从12月11日表复制出新表并刷新至12月15日收盘。[飞书新表](https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=beOOmf)
 
-共494家公司。新增洋河股份、深圳燃气、确成股份，保留原有491家公司。新增范围及入选原因见 additions.json。
+共499家公司。新增洋河股份、深圳燃气、确成股份，保留原有491家公司。新增范围及入选原因见 additions.json。
 
 46家公司有114项年度预测变化。年度利润与四个季度之和共核对1482组。旧值、新值及变动比例见 annual_changes.csv。
 
 行业按当日申万公布市值排序，新增公司已补充主营构成。三列笔记、11月27日预测存档、Q4锁定值、18条条件格式和29px行高均已核验。新增公司的历史预测存档留空。
 
-## 2026-12-18 refresh
+## 2026-12-30 refresh
 
-从12月15日表复制出新表并刷新至12月18日收盘。[飞书新表](https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=xx4bCA)
+从12月15日表复制出新表并刷新至12月18日收盘。[飞书新表](https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=SIsO4b)
 
-保留全部494家公司，无新增或移除。
+保留原有494家公司，新增5家公司。
 
 32家公司有79项年度预测变化。年度利润与四个季度之和共核对1482组。旧值、新值及变动比例见 annual_changes.csv。
 
 行业按当日申万公布市值排序。三列笔记、11月27日预测存档、Q4锁定值、18条条件格式和29px行高均已核验。
+
+## 2026-12-30 refresh
+
+从12月11日表复制出新表并刷新至12月15日收盘。[飞书新表](https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=SIsO4b)
+
+共499家公司。新增亿联网络、华翔股份、峨眉山Ａ、行动教育、国脉科技，保留原有494家公司。新增范围及入选原因见 additions.json。
+
+78家公司有200项年度预测变化。年度利润与四个季度之和共核对1497组。旧值、新值及变动比例见 annual_changes.csv。
+
+行业按当日申万公布市值排序，新增公司已补充主营构成。三列笔记、11月27日预测存档、Q4锁定值、18条条件格式和29px行高均已核验。新增公司的历史预测存档留空。

@@ -1,0 +1,76 @@
+{
+  "asof": "2026-12-30",
+  "existing": 494,
+  "added": 5,
+  "removed": 0,
+  "final": 499,
+  "additions": [
+    {
+      "code": "300628.SZ",
+      "name": "亿联网络",
+      "market_cap_yi": 612.4,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备",
+      "l2_rank": 10,
+      "reason": "市值超过600亿元"
+    },
+    {
+      "code": "603112.SH",
+      "name": "华翔股份",
+      "market_cap_yi": 155.7,
+      "sw_l1": "家用电器",
+      "sw_l2": "家电零部件Ⅱ",
+      "l2_rank": 2,
+      "reason": "申万二级市值前二"
+    },
+    {
+      "code": "000888.SZ",
+      "name": "峨眉山Ａ",
+      "market_cap_yi": 113.4,
+      "sw_l1": "社会服务",
+      "sw_l2": "旅游及景区",
+      "l2_rank": 2,
+      "reason": "申万二级市值前二"
+    },
+    {
+      "code": "605098.SH",
+      "name": "行动教育",
+      "market_cap_yi": 71.5,
+      "sw_l1": "社会服务",
+      "sw_l2": "教育",
+      "l2_rank": 1,
+      "reason": "申万二级市值前二"
+    },
+    {
+      "code": "002093.SZ",
+      "name": "国脉科技",
+      "market_cap_yi": 63.6,
+      "sw_l1": "社会服务",
+      "sw_l2": "教育",
+      "l2_rank": 2,
+      "reason": "申万二级市值前二"
+    }
+  ],
+  "forecast_changes": 724,
+  "q3_actual_count": 499,
+  "q3_actual_complete": true,
+  "q4_actual_count": 0,
+  "q4_lock_column_inserted": false,
+  "status": "completed",
+  "online_written": true,
+  "source_sheet": "xx4bCA",
+  "source_rule_count": 18,
+  "annual_changes": 200,
+  "annual_changed_companies": 78,
+  "annual_quarter_reconciliations": 1497,
+  "personal_notes_preserved": 3,
+  "q4_lock_prepared": true,
+  "q4_lock_written": true,
+  "sheet_id": "SIsO4b",
+  "url": "https://my.feishu.cn/wiki/DlRmwrJOgiWIVhkWZtsc6h0Bnnd?sheet=SIsO4b",
+  "existing_q4_locks_preserved": true,
+  "conditional_format_rules": 18,
+  "row_height_px": 29,
+  "profit_forecast_archive_preserved": true,
+  "industry_order": "sw_daily official L1/L2 caps, same as project 2.2"
+}
